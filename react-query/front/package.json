@@ -46,5 +46,9 @@
     "eslint-plugin-react-hooks": "^4.6.2",
     "prettier": "^2.4.1",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "minimatch@>=7 <11.0.8": "^11.0.8",
+    "ws@>=8 <8.23.0": "^8.23.0"
   }
 }
