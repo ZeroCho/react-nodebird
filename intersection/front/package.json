@@ -12,7 +12,6 @@
   "license": "ISC",
   "dependencies": {
     "@ant-design/icons": "^4.3.0",
-    "@faker-js/faker": "^6.3.1",
     "@next/bundle-analyzer": "^16.4.6",
     "antd": "^4.8.6",
     "axios": "^1.21.1",
