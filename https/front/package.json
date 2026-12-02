@@ -14,7 +14,7 @@
     "@ant-design/icons": "^4.2.2",
     "@next/bundle-analyzer": "^12.3.4",
     "antd": "^4.6.6",
-    "axios": "^1.3.4",
+    "axios": "^1.21.1",
     "babel-plugin-styled-components": "^1.11.1",
     "cross-env": "^7.0.2",
     "faker": "^4.1.0",
