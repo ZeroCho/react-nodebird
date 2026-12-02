@@ -18,7 +18,12 @@
     "forest-express-sequelize": "^9.2.7",
     "morgan": "^1.12.1",
     "require-all": "^3.0.0",
-    "sequelize": "~6.29.0",
+    "sequelize": "^6.37.8",
     "mysql2": "^3.26.0"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }

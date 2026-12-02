@@ -10,7 +10,7 @@
   "license": "MIT",
   "dependencies": {
     "axios": "^1.21.1",
-    "bcrypt": "^5.0.0",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.5",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
@@ -23,13 +23,18 @@
     "mysql2": "^3.26.0",
     "passport": "^0.4.1",
     "passport-local": "^1.0.0",
-    "sequelize": "^6.1.0",
+    "sequelize": "^6.37.8",
     "sequelize-cli": "^6.0.0"
   },
   "devDependencies": {
     "eslint": "^7.3.1",
     "eslint-config-airbnb": "^18.2.0",
     "eslint-plugin-jsx-a11y": "^6.3.1",
-    "nodemon": "2.0.4"
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }

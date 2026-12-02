@@ -10,8 +10,7 @@
   "author": "ZeroCho",
   "license": "ISC",
   "dependencies": {
-    "aws-sdk": "^2.766.0",
-    "bcrypt": "^5.0.0",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.5",
     "cors": "^2.8.5",
     "cross-env": "^7.0.2",
@@ -22,16 +21,22 @@
     "hpp": "^0.2.3",
     "morgan": "^1.10.0",
     "multer": "^2.5.0",
-    "multer-s3": "^2.9.0",
+    "multer-s3": "^3.0.1",
     "mysql2": "^3.26.0",
     "nodemailer": "^10.0.6",
     "passport": "^0.4.1",
     "passport-local": "^1.0.0",
-    "pm2": "^5.2.2",
-    "sequelize": "^6.29.0",
-    "sequelize-cli": "^5.5.1"
+    "pm2": "^7.1.2",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^5.5.1",
+    "@aws-sdk/client-s3": "^3.1183.0"
   },
   "devDependencies": {
-    "nodemon": "^2.0.4"
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }
