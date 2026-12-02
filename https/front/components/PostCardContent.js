@@ -24,7 +24,8 @@ const PostCardContent = ({ postData, editMode, onChangePost, onCancelUpdate }) =
     onCancelUpdate();
   });
 
-  return ( // 첫 번째 게시글 #해시태그 #해시태그
+  return (
+    // 첫 번째 게시글 #해시태그 #해시태그
     <div>
       {editMode
         ? (
@@ -38,7 +39,7 @@ const PostCardContent = ({ postData, editMode, onChangePost, onCancelUpdate }) =
         )
         : postData.split(/(#[^\s#]+)/g).map((v, i) => {
           if (v.match(/(#[^\s#]+)/)) {
-            return <Link href={`/hashtag/${v.slice(1)}`} prefetch={false} key={i}><a>{v}</a></Link>;
+            return <Link href={`/hashtag/${v.slice(1)}`} prefetch={false} key={i}>{v}</Link>;
           }
           return v;
         })}

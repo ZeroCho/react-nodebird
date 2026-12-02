@@ -30,12 +30,12 @@ const AppLayout: FC = ({ children }) => {
       <Menu mode="horizontal" selectedKeys={[router.pathname]}>
         <Menu.Item key="/">
           <Link href="/">
-            <a>노드버드</a>
+            노드버드
           </Link>
         </Menu.Item>
         <Menu.Item key="/profile">
           <Link href="/profile">
-            <a>프로필</a>
+            프로필
           </Link>
         </Menu.Item>
         <Menu.Item key="/search">

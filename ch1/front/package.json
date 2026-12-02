@@ -4,25 +4,25 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "next -p 3060",
-    "build": "next build",
+    "dev": "next dev --webpack -p 3060",
+    "build": "next build --webpack",
     "start": "next start"
   },
   "author": "ZeroCho",
   "license": "MIT",
   "dependencies": {
     "antd": "^4.2.5",
-    "next": "^12.3.4",
+    "next": "^16.4.6",
     "prop-types": "^15.7.2",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "eslint": "^7.1.0",
-    "eslint-plugin-import": "^2.20.2",
-    "eslint-plugin-react": "^7.20.0",
-    "eslint-plugin-react-hooks": "^4.0.4",
-    "nodemon": "^2.0.4",
-    "webpack": "^5.76.3"
+    "eslint": "^8.57.1",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "nodemon": "^3.1.14",
+    "webpack": "^5.101.0"
   }
 }

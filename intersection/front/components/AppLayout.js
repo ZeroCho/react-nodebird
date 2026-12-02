@@ -29,8 +29,8 @@ function AppLayout({ children }) {
         mode="horizontal"
         selectedKeys={[router.pathname]}
         items={[
-          { label: <Link href="/"><a>노드버드</a></Link>, key: '/' },
-          { label: <Link href="/profile"><a>프로필</a></Link>, key: '/profile' },
+          { label: <Link href="/">노드버드</Link>, key: '/' },
+          { label: <Link href="/profile">프로필</Link>, key: '/profile' },
           { label: <SearchInput
             enterButton
             value={searchInput}
