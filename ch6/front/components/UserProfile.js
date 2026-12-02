@@ -18,29 +18,26 @@ const UserProfile = () => {
       actions={[
         <div key="twit">
           <Link href={`/user/${me.id}`}>
-            <a>
-              짹짹
-              <br />
-              {me.Posts.length}
-            </a>
+            짹짹
+                          <br />
+            {me.Posts.length}
+
           </Link>
         </div>,
         <div key="followings">
           <Link href="/profile">
-            <a>
-              팔로잉
-              <br />
-              {me.Followings.length}
-            </a>
+            팔로잉
+                          <br />
+            {me.Followings.length}
+
           </Link>
         </div>,
         <div key="followings">
           <Link href="/profile">
-            <a>
-              팔로워
-              <br />
-              {me.Followers.length}
-            </a>
+            팔로워
+                          <br />
+            {me.Followers.length}
+
           </Link>
         </div>,
       ]}

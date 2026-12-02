@@ -7,14 +7,14 @@ const AppLayout = ({ children }) => {
   return (
     <div>
       <Menu mode="horizontal">
-        <Menu.Item key="home"><Link href="/"><a>노드버드</a></Link></Menu.Item>
-        <Menu.Item key="profile"><Link href="/profile"><a>프로필</a></Link></Menu.Item>
+        <Menu.Item key="home"><Link href="/">노드버드</Link></Menu.Item>
+        <Menu.Item key="profile"><Link href="/profile">프로필</Link></Menu.Item>
         <Menu.Item key="mail">
           <Input.Search enterButton style={{ verticalAlign: 'middle' }} />
         </Menu.Item>
       </Menu>
       <Link href="/signup">
-        <a><Button>회원가입</Button></a>
+        <Button>회원가입</Button>
       </Link>
       {children}
     </div>

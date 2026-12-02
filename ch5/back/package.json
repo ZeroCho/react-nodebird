@@ -9,8 +9,8 @@
   "author": "ZeroCho",
   "license": "MIT",
   "dependencies": {
-    "axios": "^0.19.2",
-    "bcrypt": "^5.0.0",
+    "axios": "^1.21.1",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.5",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
@@ -19,17 +19,22 @@
     "helmet": "^3.22.1",
     "hpp": "^0.2.3",
     "morgan": "^1.10.0",
-    "multer": "^1.4.2",
-    "mysql2": "^2.1.0",
-    "passport": "^0.4.1",
+    "multer": "^2.5.0",
+    "mysql2": "^3.26.0",
+    "passport": "^0.7.0",
     "passport-local": "^1.0.0",
-    "sequelize": "^6.29.0",
+    "sequelize": "^6.37.8",
     "sequelize-cli": "^5.5.1"
   },
   "devDependencies": {
     "eslint": "^7.2.0",
     "eslint-config-airbnb": "^18.1.0",
     "eslint-plugin-jsx-a11y": "^6.2.3",
-    "nodemon": "^2.0.4"
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }

@@ -98,10 +98,14 @@ router.post('/', isNotLoggedIn, async (req, res, next) => { // POST /user/
   }
 });
 
-router.post('/logout', isLoggedIn, (req, res) => {
-  req.logout();
-  req.session.destroy();
-  res.send('ok');
+router.post('/logout', isLoggedIn, (req, res, next) => {
+  req.logout(error => {
+    if (error) return next(error);
+    req.session.destroy(error => {
+      if (error) return next(error);
+      res.send('ok');
+    });
+  });
 });
 
 router.patch('/nickname', isLoggedIn, async (req, res, next) => {

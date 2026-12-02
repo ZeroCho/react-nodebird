@@ -6,19 +6,26 @@
     "start": "node ./server.js"
   },
   "dependencies": {
-    "body-parser": "1.19.0",
+    "body-parser": "^1.20.4",
     "chalk": "~1.1.3",
-    "cookie-parser": "1.4.4",
+    "cookie-parser": "^1.4.7",
     "cors": "2.8.5",
-    "debug": "~4.0.1",
+    "debug": "^4.4.3",
     "dotenv": "~6.1.0",
-    "express": "~4.16.3",
+    "express": "^4.21.2",
     "express-jwt": "8.4.1",
     "forest-express": "^10.1.10",
     "forest-express-sequelize": "^9.2.7",
-    "morgan": "1.9.1",
+    "morgan": "^1.12.1",
     "require-all": "^3.0.0",
-    "sequelize": "~6.29.0",
-    "mysql2": "~1.7.0"
+    "sequelize": "^6.37.8",
+    "mysql2": "^3.26.0"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    },
+    "moment": "^2.30.1",
+    "@babel/runtime@^7": "^7.28.0"
   }
 }

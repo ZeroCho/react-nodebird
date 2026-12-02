@@ -55,7 +55,7 @@ const PostCardContent: VFC<Props> = ({ postData, editMode, onChangePost, onCance
           if (v.match(/(#[^\s#]+)/)) {
             return (
               <Link href={`/hashtag/${v.slice(1)}`} prefetch={false} key={i}>
-                <a>{v}</a>
+                {v}
               </Link>
             );
           }

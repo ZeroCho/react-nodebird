@@ -1,7 +1,7 @@
-const AWS = require('aws-sdk');
+const { S3Client, GetObjectCommand, PutObjectCommand } = require('@aws-sdk/client-s3');
 const sharp = require('sharp');
 
-const s3 = new AWS.S3();
+const s3 = new S3Client();
 
 exports.handler = async (event, context, callback) => {
   const Bucket = event.Records[0].s3.bucket.name; // react-nodebird-s3
@@ -13,17 +13,18 @@ exports.handler = async (event, context, callback) => {
   console.log('filename', filename, 'ext', ext);
 
   try {
-    const s3Object = await s3.getObject({ Bucket, Key }).promise();
-    console.log('original', s3Object.Body.length);
-    const resizedImage = await sharp(s3Object.Body)
+    const s3Object = await s3.send(new GetObjectCommand({ Bucket, Key }));
+    const original = Buffer.from(await s3Object.Body.transformToByteArray());
+    console.log('original', original.length);
+    const resizedImage = await sharp(original)
       .resize(400, 400, { fit: 'inside' })
       .toFormat(requiredFormat)
       .toBuffer();
-    await s3.putObject({
+    await s3.send(new PutObjectCommand({
       Bucket,
       Key: `thumb/${filename}`,
       Body: resizedImage,
-    }).promise();
+    }));
     console.log('put', resizedImage.length);
     return callback(null, `thumb/${filename}`);
   } catch (error) {

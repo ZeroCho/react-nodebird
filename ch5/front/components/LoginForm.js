@@ -52,7 +52,7 @@ const LoginForm = () => {
       </div>
       <ButtonWrapper>
         <Button type="primary" htmlType="submit" loading={logInLoading}>로그인</Button>
-        <Link href="/signup"><a><Button>회원가입</Button></a></Link>
+        <Link href="/signup"><Button>회원가입</Button></Link>
       </ButtonWrapper>
     </FormWrapper>
   );

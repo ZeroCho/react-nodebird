@@ -119,13 +119,10 @@ const Signup = () => {
 };
 
 export const getServerSideProps = async (context: GetServerSidePropsContext) => {
-  const cookie = context.req ? context.req.headers.cookie : '';
-  axios.defaults.headers.Cookie = '';
-  if (context.req && cookie) {
-    axios.defaults.headers.Cookie = cookie;
-  }
-  const response = await loadMyInfoAPI();
-  if (response.data) {
+  const { data: user } = await axios.get('/user', {
+    headers: { Cookie: context.req.headers.cookie || '' },
+  });
+  if (user) {
     return {
       redirect: {
         destination: '/',
